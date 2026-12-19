@@ -2,11 +2,11 @@
 c++ based hospital management system
 
 ## features 
-patient registration
-patient id manage
-doctor management
-appointment management
-medical records
+patient registration,,,
+patient id manage,,,
+doctor management,,,
+appointment management,,,
+medical records,,,
 billing system
 
 ## language
